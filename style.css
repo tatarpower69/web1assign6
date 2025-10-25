@@ -1,0 +1,91 @@
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f2f4f8;
+  color: #222;
+  margin: 20px 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #a30000;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #d24747;
+  margin-top: 25px;
+  border-left: 4px solid #be383a;
+  padding-left: 8px;
+}
+
+.part {
+  background-color: #fff;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.task {
+  margin-top: 10px;
+}
+
+button {
+  background-color: #b40000;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #7d0101;
+}
+
+input {
+  padding: 7px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 210px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0052a3;
+}
+
+#box,
+#hoverBox {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #fff;
+  text-align: center;
+  transition: 0.3s;
+}
+
+#hoverBox {
+  height: 70px;
+  background-color: #e2e2e2;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 25px;
+}
+
+li {
+  margin: 5px 0;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+#error {
+  color: #d22;
+  font-size: 14px;
+}

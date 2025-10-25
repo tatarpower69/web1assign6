@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JavaScript Practice — Assignment #6</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>JavaScript Assignment #6 — DOM & Events</h1>
+
+    <section class="part" id="intro">
+      <h2>Part 1 — Getting Started with JS</h2>
+
+      <div class="task">
+        <h3>Task 0 — First Script</h3>
+        <p>Open the console and look .Also, check the alert message.</p>
+      </div>
+
+      <div class="task">
+        <h3>Task 1 — Variables and Operators</h3>
+        <button onclick="showVariables()">Show Variables Example</button>
+      </div>
+    </section>
+
+    <section class="part" id="dom">
+      <h2>Part 2 — DOM Manipulation</h2>
+
+      <div class="task">
+        <h3>Task 2 — Changing Text</h3>
+        <p id="text">Here’s some default text.</p>
+        <button onclick="changeText()">Update Paragraph</button>
+      </div>
+
+      <div class="task">
+        <h3>Task 3 — Styling Elements</h3>
+        <div id="box">This box will change color and font size.</div>
+        <button onclick="changeColor()">Change Background</button>
+        <button onclick="changeFontSize()">Resize Text</button>
+      </div>
+
+      <div class="task">
+        <h3>Task 4 — Create or Remove Items</h3>
+        <ul id="myList">
+          <li>First Element</li>
+        </ul>
+        <button onclick="addItem()">Add New Item</button>
+        <button onclick="removeItem()">Delete Last Item</button>
+      </div>
+    </section>
+
+    <section class="part" id="events">
+      <h2>Part 3 — Working with Events</h2>
+
+      <div class="task">
+        <h3>Task 5 — Mouse Events</h3>
+        <div id="hoverBox" class="hover-area">Hover over this box!</div>
+      </div>
+
+      <div class="task">
+        <h3>Task 6 — Keyboard Events</h3>
+        <input type="text" id="liveInput" placeholder="Start typing..." />
+        <p>Live text: <span id="display"></span></p>
+      </div>
+
+      <div class="task">
+        <h3>Task 7 — Simple Form Validation</h3>
+        <form id="myForm">
+          <input type="text" id="nameField" placeholder="Full name" /><br /><br />
+          <input type="email" id="emailField" placeholder="Email address" /><br /><br />
+          <input type="password" id="passwordField" placeholder="Password" /><br /><br />
+          <button type="submit">Send</button>
+          <p id="error" class="error"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="part" id="todo">
+      <h2>Part 4 — Mini Project: To-Do List</h2>
+      <div class="todo-container">
+        <input type="text" id="taskInput" placeholder="Write your task here..." />
+        <button onclick="addTask()">Add</button>
+        <ul id="taskList"></ul>
+      </div>
+    </section>
+  </body>
+</html>
